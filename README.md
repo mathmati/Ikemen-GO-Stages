@@ -2,9 +2,44 @@
 
 Experimenting with what’s possible for stages
 
-**[Download the gameplay video](https://github.com/mathmati/Ikemen-GO-Stages/releases/download/v1.0/Ikemen-GO-Stages.mp4)** · All eight stages · 1 min 08 sec · MP4 · 67 MB
+## Playing with sound
 
-Select a stage below to download its ZIP. [Installation](#installation)
+**[Download the gameplay video](https://github.com/mathmati/Ikemen-GO-Stages/releases/download/playing-with-sound/Playing-with-sound.mp4)** · 1 min 32 sec · MP4 · 41 MB
+
+Select a stage to download its ZIP. [Installation](#installation) · [Release notes](https://github.com/mathmati/Ikemen-GO-Stages/releases/tag/playing-with-sound)
+
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/mathmati/Ikemen-GO-Stages/releases/download/playing-with-sound/Violet-Hour-V2.zip"><img src="previews/Violet-Hour-V2.jpg" alt="Violet Hour V2 gameplay" width="100%"></a><br>
+<strong><a href="https://github.com/mathmati/Ikemen-GO-Stages/releases/download/playing-with-sound/Violet-Hour-V2.zip">Violet Hour V2</a></strong> · ZIP · 19.6 MB<br>
+Land three quick hits and the DJ plays your rhythm back.
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/mathmati/Ikemen-GO-Stages/releases/download/playing-with-sound/Tidal-Mirror.zip"><img src="previews/Tidal-Mirror.jpg" alt="Tidal Mirror gameplay" width="100%"></a><br>
+<strong><a href="https://github.com/mathmati/Ikemen-GO-Stages/releases/download/playing-with-sound/Tidal-Mirror.zip">Tidal Mirror</a></strong> · ZIP · 3.5 MB<br>
+Landings send ripples across the water. Knockdowns make a bigger splash.
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/mathmati/Ikemen-GO-Stages/releases/download/playing-with-sound/Sumi-Court.zip"><img src="previews/Sumi-Court.jpg" alt="Sumi Court gameplay" width="100%"></a><br>
+<strong><a href="https://github.com/mathmati/Ikemen-GO-Stages/releases/download/playing-with-sound/Sumi-Court.zip">Sumi Court</a></strong> · ZIP · 2.1 MB<br>
+Listen for the brush as you dash across the paper and leave a trail of ink.
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/mathmati/Ikemen-GO-Stages/releases/download/playing-with-sound/Solstice-Pendulum.zip"><img src="previews/Solstice-Pendulum.jpg" alt="Solstice Pendulum gameplay" width="100%"></a><br>
+<strong><a href="https://github.com/mathmati/Ikemen-GO-Stages/releases/download/playing-with-sound/Solstice-Pendulum.zip">Solstice Pendulum</a></strong> · 3D preview · ZIP · 1.0 MB<br>
+A knockdown sounds the gong and sets the bronze rings in motion.
+</td>
+</tr>
+</table>
+
+Violet Hour V2 installs alongside the original. Solstice Pendulum is a preview. You may see black edges when the camera pans, and the lighting can drift out of sync.
+
+## Original collection
+
+**[Download the gameplay video](https://github.com/mathmati/Ikemen-GO-Stages/releases/download/v1.0/Ikemen-GO-Stages.mp4)** · Eight stages · 1 min 08 sec · MP4 · 67 MB
 
 <table>
 <tr>
@@ -59,7 +94,7 @@ Fireworks at midnight. Hit the balloons to pop them.
 
 ## Installation
 
-Use a recent [Ikemen GO nightly build](https://github.com/ikemen-engine/Ikemen-GO/releases/tag/nightly) with stage shaders. Enable 3D models for Last Light. Tested in 16:9 singles.
+Use a recent [Ikemen GO nightly build](https://github.com/ikemen-engine/Ikemen-GO/releases/tag/nightly) with stage shaders. Use OpenGL for Tidal Mirror and Solstice Pendulum. Enable 3D models for Last Light and Solstice Pendulum. Tested in 16:9 singles.
 
 1. Extract a stage ZIP into your game folder. Keep the folders inside `stages` intact.
 2. Add the matching line below under `[ExtraStages]` in `data/select.def` or your screenpack’s select file.
@@ -67,6 +102,10 @@ Use a recent [Ikemen GO nightly build](https://github.com/ikemen-engine/Ikemen-G
 
 | Stage | Line to add |
 | --- | --- |
+| Violet Hour V2 | `stages/violet_hour_v2/violet_hour_v2.def` |
+| Tidal Mirror | `stages/tidal_mirror/tidal_mirror.def` |
+| Sumi Court | `stages/sumi_court/sumi_court.def` |
+| Solstice Pendulum | `stages/solstice_pendulum/solstice_pendulum.def` |
 | Last Light | `stages/mirage_quay/mirage_quay.def` |
 | Cape Aurelia | `stages/afterglow_orbit/afterglow_orbit.def` |
 | Midnight Current | `stages/afterglow_reef/afterglow_reef.def` |
