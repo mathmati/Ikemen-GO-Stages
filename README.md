@@ -2,6 +2,33 @@
 
 Experimenting with what’s possible for stages
 
+## Event Horizon
+
+[![Kung Fu Man 720 fights beneath the blue polar jets in Round 3 of Event Horizon Umbra](previews/Event-Horizon-Umbra.jpg)](https://github.com/mathmati/Ikemen-GO-Stages/releases/download/event-horizon/Event-Horizon-Umbra.mp4)
+
+**[Download Umbra](https://github.com/mathmati/Ikemen-GO-Stages/releases/download/event-horizon/Event-Horizon-Umbra.zip)** · [Watch the fight](https://github.com/mathmati/Ikemen-GO-Stages/releases/download/event-horizon/Event-Horizon-Umbra.mp4) · 43 sec · 720p60 · [Frame data and inputs](https://github.com/mathmati/Ikemen-GO-Stages/releases/download/event-horizon/Umbra-Capture.zip) · [Installation](#installation)
+
+Run across the basalt to light the cracks underfoot. A heavy hit bends the light around the fighters. Take the fight to Round 3 and watch the blue jets flare as one fighter reaches a quarter of their life or less.
+
+Recorded in Ikemen GO with the default HUD and scripted controller inputs. Two cuts skip the waits between rounds. The hit pauses, camera moves and knockout slowdown all come from the game.
+
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/mathmati/Ikemen-GO-Stages/releases/download/event-horizon/Event-Horizon.mp4"><img src="previews/Event-Horizon.jpg" alt="Event Horizon gameplay" width="100%"></a><br>
+<strong><a href="https://github.com/mathmati/Ikemen-GO-Stages/releases/download/event-horizon/Event-Horizon.zip">Event Horizon</a></strong> · <a href="https://github.com/mathmati/Ikemen-GO-Stages/releases/download/event-horizon/Event-Horizon.mp4">Watch clip</a><br>
+The original black hole stage. Light from the far side of the disk arcs over and under the shadow.
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/mathmati/Ikemen-GO-Stages/releases/download/event-horizon/Solstice-Pendulum.mp4"><img src="previews/Solstice-Pendulum-V2.jpg" alt="Solstice Pendulum V2 gameplay" width="100%"></a><br>
+<strong><a href="https://github.com/mathmati/Ikemen-GO-Stages/releases/download/event-horizon/Solstice-Pendulum-V2.zip">Solstice Pendulum V2</a></strong> · <a href="https://github.com/mathmati/Ikemen-GO-Stages/releases/download/event-horizon/Solstice-Pendulum.mp4">Watch clip</a><br>
+A wider hall keeps the 3D scenery in view during pans. The lighting follows the swing of the pendulum.
+</td>
+</tr>
+</table>
+
+All three stages install separately. [Tidal Mirror clip](https://github.com/mathmati/Ikemen-GO-Stages/releases/download/event-horizon/Tidal-Mirror.mp4) · [Sumi Court clip](https://github.com/mathmati/Ikemen-GO-Stages/releases/download/event-horizon/Sumi-Court.mp4) · [Release notes](https://github.com/mathmati/Ikemen-GO-Stages/releases/tag/event-horizon)
+
 ## Playing with sound
 
 **[Download the gameplay video](https://github.com/mathmati/Ikemen-GO-Stages/releases/download/playing-with-sound/Playing-with-sound.mp4)** · 1 min 32 sec · MP4 · 41 MB
@@ -94,7 +121,7 @@ Fireworks at midnight. Hit the balloons to pop them.
 
 ## Installation
 
-Use a recent [Ikemen GO nightly build](https://github.com/ikemen-engine/Ikemen-GO/releases/tag/nightly) with stage shaders. Use OpenGL for Tidal Mirror and Solstice Pendulum. Enable 3D models for Last Light and Solstice Pendulum. Tested in 16:9 singles.
+Use a recent [Ikemen GO nightly build](https://github.com/ikemen-engine/Ikemen-GO/releases/tag/nightly) with stage shaders. Use OpenGL for both Event Horizon stages, Tidal Mirror and both versions of Solstice Pendulum. Enable 3D models for Last Light and both versions of Solstice Pendulum. Tested in 16:9 singles.
 
 1. Extract a stage ZIP into your game folder. Keep the folders inside `stages` intact.
 2. Add the matching line below under `[ExtraStages]` in `data/select.def` or your screenpack’s select file.
@@ -102,6 +129,9 @@ Use a recent [Ikemen GO nightly build](https://github.com/ikemen-engine/Ikemen-G
 
 | Stage | Line to add |
 | --- | --- |
+| Event Horizon Umbra | `stages/event_horizon_umbra/event_horizon_umbra.def` |
+| Event Horizon | `stages/event_horizon/event_horizon.def` |
+| Solstice Pendulum V2 | `stages/solstice_pendulum_v2/solstice_pendulum_v2.def` |
 | Violet Hour V2 | `stages/violet_hour_v2/violet_hour_v2.def` |
 | Tidal Mirror | `stages/tidal_mirror/tidal_mirror.def` |
 | Sumi Court | `stages/sumi_court/sumi_court.def` |
